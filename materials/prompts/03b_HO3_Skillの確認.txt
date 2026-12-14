@@ -1,0 +1,7 @@
+【新しいチャットで、Skillを呼び出して試す】
+@english-reading-coach
+次の英文を読みたいです。目標は授業の予習です。
+"Correlation does not imply causation, but it is often the first clue that something worth investigating is going on."
+
+【Skillを直したいとき（スキルの画面で直す）】
+このSkillを使ってみて、次の点を直したいです：【例 ヒントが一度に多すぎる。1回に1つにしてほしい】

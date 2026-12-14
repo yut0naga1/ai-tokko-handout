@@ -1,0 +1,3 @@
+/company-comparison
+input フォルダの旅行・観光業界3社を比較してください。成果物は output/comparison_table.csv だけで構いません。
+作業の最初に、どのSkillのどのファイルを読んだかを示してください。

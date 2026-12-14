@@ -1,0 +1,16 @@
+﻿観点,ルミナ食品,ハルカゼ・フーズ,ミナモ製菓,根拠
+事業内容,冷凍食品（家庭用・業務用）,調味料・健康志向の食品,菓子（チョコ・スナック・焼き菓子）,company_profiles.md
+売上の増加率（2021→2025）,18.9%,56.1%,3.0%,financials.csv revenue_oku_yen
+営業利益率（2021）,5.0%,6.1%,7.0%,financials.csv operating_income÷revenue
+営業利益率（2022）,4.5%,6.8%,5.8%,financials.csv operating_income÷revenue
+営業利益率（2023）,5.0%,6.9%,5.9%,financials.csv operating_income÷revenue
+営業利益率（2024）,5.6%,5.1%,6.3%,financials.csv operating_income÷revenue
+営業利益率（2025）,5.9%,7.0%,5.7%,financials.csv operating_income÷revenue
+安定性（営業利益率の最大−最小）,1.4ポイント,1.9ポイント,1.7ポイント,financials.csv から計算
+新卒採用数（2025）,62人,30人,70人,financials.csv new_grad_hires
+採用比率（2025、新卒採用数÷従業員数）,2.8%,2.6%,1.9%,financials.csv new_grad_hires÷employees
+年間休日,122日,120日,125日,recruiting.md
+平均残業時間（月）,18時間,公表なし,14時間,recruiting.md
+男性の育児休業取得率,52%,公表なし,68%,recruiting.md
+リスク,原材料・電気代の値上がり、物流の人手不足,人材の採用・育成が成長に追いつかない,国内人口の減少、若い世代のお菓子離れ,company_profiles.md・industry_overview.md
+面接で確かめたいこと,物流の人手不足への対応,新入社員の育成の進め方,若い世代向けの商品戦略,資料から作成
