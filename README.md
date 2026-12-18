@@ -20,7 +20,7 @@ Gemini・Gemini Notebook（旧NotebookLM）・Google Antigravity・Skills を使
 | `materials/fallback/` | 演習がうまく動かなかったときの代替教材 |
 | `materials/demo_injection/` | プロンプトインジェクションの体験（手順・答え合わせ・体験用の架空記事）。授業のあとに一人で試す |
 | `materials/skills/` | サンプルのSkill（Gemini用・Antigravity用） |
-| `materials/hackathon/` | ハッカソンのスタートの依頼文・企画シート・改善ログなど |
+| `materials/hackathon/` | ハッカソンのスタートの依頼文・企画シート・改善ログ・発表シート（メリットの3要素）・フィードバックシートなど |
 
 ## 使い方
 
